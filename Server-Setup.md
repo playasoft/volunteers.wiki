@@ -28,18 +28,20 @@ Make sure to secure the installation:
 
 Follow the instructions, but generally you should answer **y** to all of the questions.
 
-### Database user
+### Set up the VolDB database
+Now we need to do a few things:
+
+Open the mysql prompt: `mysql`
+
+create a database that voldb will use: `CREATE DATABASE 'database';`
+
 Now we need to make a user for the database.
 
-Open the mysql prompt:
+Type the following commands, replacing the relevant text with your own:
 
-`mysql`
+`CREATE USER 'user'@'localhost' IDENTIFIED BY 'password';`
 
-Type the following commands:
-
-`CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`
-
-`GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';`
+`GRANT ALL PRIVILEGES ON 'database' . * TO 'user'@'localhost';`
 
 Remember these for when you edit the .env file in the laravel folder for VolDB!
 
