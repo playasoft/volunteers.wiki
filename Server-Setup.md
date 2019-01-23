@@ -33,7 +33,7 @@ Now we need to do a few things:
 
 Open the mysql prompt: `mysql`
 
-create a database that voldb will use: `CREATE DATABASE 'database';`
+Create a database that voldb will use: `CREATE DATABASE 'database';`
 
 Now we need to make a user for the database.
 
