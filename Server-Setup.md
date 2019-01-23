@@ -3,7 +3,7 @@ Outlined below are instructions on setting up a server to host voldb
 The following command examples are all using Debian 9. Use whichever relevant package manager your distro uses.
 
 # Prerequisites
-Obviously you'll need **sudo** privileges.
+You'll need **sudo** privileges. 
 
 Update your package lists:
 
@@ -16,11 +16,11 @@ We need the build essentials for npm package installations:
 # Server setup
 ## NGINX
 ### Installation 
-`sudo apt install nginx`
+`sudo apt-get install nginx`
 
 ## mysql
 ### Installation
-`sudo apt install mysql-server`
+`sudo apt-get install mysql-server`
 
 ### Configuration
 Make sure to secure the installation:
@@ -47,7 +47,7 @@ Remember these for when you edit the .env file in the laravel folder for VolDB!
 
 ## PHP
 ### Installation
-`sudo apt install php-fpm php-mysql php-mbstring php-xml php-zip`
+`sudo apt-get install php-fpm php-mysql php-mbstring php-xml php-zip`
 
 As of the time of writing, php 7.2 isn't default on Debian 9, here's how I fixed that
 
@@ -115,7 +115,7 @@ Well done, you've set up the core web server stuff!
 
 `sudo apt-get install -y nodejs`
 
-`sudo apt install composer`
+`sudo apt-get install composer`
 
 ## Installation
 Now we have to git clone to our directory we used in the nginx config:
