@@ -136,7 +136,7 @@ user = www-data
 group = www-data
 ```
 
-to whichever user owns the /home/your_website directory.
+to whichever user and group owns the /home/your_website directory.
 
 `systemctl restart php7.2-fpm.service`
 
